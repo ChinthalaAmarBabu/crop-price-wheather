@@ -1,0 +1,45 @@
+.app {
+  min-height: 100vh;
+  text-align: left;
+  background-image:
+    linear-gradient(rgba(247, 250, 247, 0.43), rgba(247, 250, 247, 0.43)),
+    url('./assets/image.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+section[id] { scroll-margin-top: 76px; }
+
+/* shared status boxes */
+.status-box {
+  padding: 28px;
+  text-align: center;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px dashed #c9d9cc;
+  border-radius: 16px;
+}
+.status-box.error { color: #8a3b2a; border-color: #e3b3a7; background: rgba(255, 240, 236, 0.7); }
+.status-box button { margin-top: 12px; }
+
+.spinner {
+  width: 26px; height: 26px; margin: 0 auto 10px;
+  border: 3px solid #cfe2d3; border-top-color: var(--green-600);
+  border-radius: 50%; animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.small-btn {
+  padding: 9px 16px; border-radius: 9px; cursor: pointer;
+  border: 1px solid #d4dfd6; background: #fff; color: var(--green-700);
+  font-size: 13px; font-weight: 600; transition: background 0.2s;
+}
+.small-btn:hover:not(:disabled) { background: #f0f6f1; }
+.small-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.small-btn.solid { background: var(--green-700); color: #fff; border-color: var(--green-700); }
+.small-btn.solid:hover:not(:disabled) { background: #12472b; }
+
+.site-footer {
+  padding: 28px 8%; text-align: center; font-size: 13px; color: #7a857d;
+}

@@ -1,0 +1,29 @@
+:root {
+  --green-900: #183c28;
+  --green-700: #185c37;
+  --green-600: #287047;
+  --muted: #647169;
+  font-family: system-ui, 'Segoe UI', Roboto, 'Noto Sans Telugu', 'Nirmala UI', sans-serif;
+  line-height: 1.5;
+  color: var(--muted);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #f4f8f4;
+}
+
+#root { width: 100%; min-height: 100svh; }
+
+h1, h2, h3, p { margin-top: 0; }
+
+button, input, select { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

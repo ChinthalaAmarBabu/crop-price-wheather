@@ -1,0 +1,12 @@
+.about-section { padding: 90px 8% 70px; }
+.about-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.about-card {
+  padding: 26px; background: rgba(255, 255, 255, 0.58); border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 18px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 12px 30px rgba(24, 60, 40, 0.08);
+}
+.about-icon { font-size: 28px; margin-bottom: 10px; }
+.about-card h3 { margin: 0 0 8px; font-size: 18px; color: #183c28; }
+.about-card p { font-size: 14px; line-height: 1.6; color: #647169; }
+@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 650px) { .about-section { padding: 70px 5% 50px; } }
